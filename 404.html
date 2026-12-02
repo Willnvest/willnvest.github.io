@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Mon Chauffeur</title>
+  <script>
+    // Adresse tapée sans les bonnes majuscules (mon-chauffeur, MON-CHAUFFEUR, monchauffeur…) : redirection vers l'application
+    (function () {
+      var p = location.pathname, low = p.toLowerCase().replace(/^\/+/, '');
+      var m = low.match(/^(mon[-_ ]?chauffeur|monchauffeur|chauffeur)(\/.*)?$/) || low.match(/^(mon%20chauffeur)(\/.*)?$/);
+      if (m) location.replace('/Mon-Chauffeur' + (p.slice(p.toLowerCase().indexOf(m[1]) + m[1].length) || '/') + location.search + location.hash);
+      else location.replace('/Mon-Chauffeur/');
+    })();
+  </script>
+</head>
+<body style="font-family:system-ui,sans-serif;padding:24px"><p>Redirection vers <a href="/Mon-Chauffeur/">Mon Chauffeur</a>…</p></body>
+</html>

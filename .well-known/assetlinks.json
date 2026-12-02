@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.willnvest.monchauffeur",
+    "sha256_cert_fingerprints": ["D3:31:0B:5A:77:2B:78:6E:D4:E0:58:26:6C:D0:99:1E:CA:1B:2F:94:D0:1A:96:0C:29:F8:91:D6:35:96:11:CA"]
+  }
+}]
